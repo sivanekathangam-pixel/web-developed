@@ -1,0 +1,60 @@
+#head{
+  color: red;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  border-style: double;
+  text-align: center;
+  border-color: black;
+  background-color: green;
+  border-radius: 5px;
+}
+#body{
+  background-color: pink;
+}
+#java{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: blueviolet;
+}
+#c{
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: blueviolet;
+}
+#python{
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: blueviolet;
+}
+#c#{
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: blueviolet;
+}
+#para1{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: justify;
+}
+#para2{
+font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: justify;
+}
+#para3{
+font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: justify;
+}
+#para4{
+font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: justify;
+}
+#pic{
+  width:400px;
+  border-style: double;
+}
+#pic1{
+width:350px;
+ border-style: double;
+}
+#pic2{
+  width:350px;
+ border-style: double;
+}
+#pic3{
+width:350px;
+ border-style: double;
+}
